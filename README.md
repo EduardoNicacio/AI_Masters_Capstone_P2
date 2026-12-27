@@ -64,5 +64,5 @@ Then open `report/module_summary.docx` in Microsoft Word and export it to PDF (t
 
 - The analysis set contains **62,298 patients**; **20.83%** missed their appointment.
 - The missed-appointment rate climbs from **3.39%** for same-day appointments to **32.30%** for appointments booked **31+ days** ahead.
-- A chi-square test of independence was significant: **χ²(3, N = 62,298) = 5596.14, p < .001**, **Cramér's V = 0.300**.
+- A chi-square test of independence was significant: **χ²(3, N = 62,298) = 5596.14, p < .001**, **Cramér's V = .300**.
 - Longer waiting times between booking and appointment are associated with higher missed-visit rates, with a moderate effect size.

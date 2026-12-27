@@ -306,7 +306,7 @@ BODY_BLOCKS = [
         "showed and 669 who missed; for 1-7 days, 11,606 who showed and 3,790 who missed; for "
         "8-30 days, 12,815 who showed and 5,727 who missed; and for 31+ days, 5,849 who showed "
         "and 2,790 who missed. The chi-square test of independence gives \u03c7\u00b2(3, N = 62,298) = "
-        "5596.14, p < .001, with Cramér's V = 0.300. The smallest expected count under "
+        "5596.14, p < .001, with Cramér's V = .300. The smallest expected count under "
         "independence is about 1,799, well above the minimum of five, and the cell-frequency, "
         "mutual-exclusivity, and one-patient-per-cell checks described in Methods passed, so the "
         "assumptions of the test were met. The result rejects the null hypothesis of independence "
@@ -321,7 +321,7 @@ BODY_BLOCKS = [
         "significance does not show that a relation is large or substantively important. Here "
         "p < .001 means that a table at least as uneven as the observed one would be very unlikely "
         "if waiting time and missed visits were independent under the test's assumptions; the "
-        "strength of the association is conveyed separately by Cramér's V = 0.300. The raw "
+        "strength of the association is conveyed separately by Cramér's V = .300. The raw "
         "p-value printed by the software as 0.0 is a floating-point underflow, the limit of "
         "numerical representation rather than a probability of exactly zero.",
     ),
