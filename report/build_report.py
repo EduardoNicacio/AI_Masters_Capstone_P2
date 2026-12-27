@@ -138,7 +138,7 @@ BODY_BLOCKS = [
     (
         "body",
         "The Medical Appointment No Shows dataset (Hoppen, 2017) records appointments at public "
-        "health clinics in Vitoria, Brazil, in 2016. The raw file contains 110,527 rows and 14 "
+        "health clinics in Vitória, Brazil, in 2016. The raw file contains 110,527 rows and 14 "
         "columns, with no missing values and no exact duplicate rows, although five patient "
         "identifiers are stored in scientific notation and are kept as text. For this report the "
         "data were reduced to an analysis set of 62,298 patients, one row per patient, after "
@@ -178,10 +178,10 @@ BODY_BLOCKS = [
         "tested their association with a chi-square test of independence on the resulting "
         "contingency table. The test is suited to nominal variables because it compares observed "
         "cell counts with the counts expected if the two variables were unrelated, and it is "
-        "paired with Cramer's V as a measure of association strength (McHugh, 2013). The expected "
-        "counts here are large, so the test's frequency requirement is easily satisfied. Cramer's "
+        "paired with Cramér's V as a measure of association strength (McHugh, 2013). The expected "
+        "counts here are large, so the test's frequency requirement is easily satisfied. Cramér's "
         "V is reported alongside the test statistic because the chi-square statistic grows with "
-        "sample size, whereas Cramer's V summarizes the strength of the association on a bounded "
+        "sample size, whereas Cramér's V summarizes the strength of the association on a bounded "
         "scale.",
     ),
     (
@@ -253,11 +253,13 @@ BODY_BLOCKS = [
     ),
     (
         "body",
-        "Figure 1 shows the distribution of waiting time in the analysis set. Same-day bookings of "
-        "0 days form the tallest bar, with 19,721 patients or 31.66% of the analysis set, and the "
-        "counts fall steeply after the first days while a long right tail stretches to 179 days. "
-        "The dashed line marks the median of 6 days, far to the left of the mean of 13.02 days, "
-        "which shows visually that a minority of long waits pulls the mean upward.",
+        "Figure 1 shows the distribution of waiting time in the analysis set. The first bar is one "
+        "day wide so that same-day bookings stand alone, and every later bar is five days wide. "
+        "Same-day bookings of 0 days form the tallest bar, with 19,721 patients or 31.66% of the "
+        "analysis set, and the counts fall steeply after the first days while a long right tail "
+        "stretches to 179 days. The dashed line marks the median of 6 days, far to the left of the "
+        "mean of 13.02 days, which shows visually that a minority of long waits pulls the mean "
+        "upward.",
     ),
     (
         "figure",
@@ -304,7 +306,7 @@ BODY_BLOCKS = [
         "showed and 669 who missed; for 1-7 days, 11,606 who showed and 3,790 who missed; for "
         "8-30 days, 12,815 who showed and 5,727 who missed; and for 31+ days, 5,849 who showed "
         "and 2,790 who missed. The chi-square test of independence gives \u03c7\u00b2(3, N = 62,298) = "
-        "5596.14, p < .001, with Cramer's V = 0.300. The smallest expected count under "
+        "5596.14, p < .001, with Cramér's V = 0.300. The smallest expected count under "
         "independence is about 1,799, well above the minimum of five, and the cell-frequency, "
         "mutual-exclusivity, and one-patient-per-cell checks described in Methods passed, so the "
         "assumptions of the test were met. The result rejects the null hypothesis of independence "
@@ -315,15 +317,13 @@ BODY_BLOCKS = [
         "body",
         "A p-value needs careful reading. Greenland et al. (2016) explain that a p-value measures "
         "how compatible the observed data are with the null hypothesis under the assumptions of "
-        "the test, not the probability that the null hypothesis is true, and that it does not "
-        "measure the size or the practical importance of an effect. The same authors warn that "
-        "p-values are frequently misread as evidence about effect magnitude or causation "
-        "(Greenland et al., 2016). Here p < .001 means that a table at least as uneven as the "
-        "observed one would be very unlikely if waiting time and missed visits were independent "
-        "under the test's assumptions; the strength of the association is conveyed separately by "
-        "Cramer's V = 0.300. The raw p-value printed by the software as 0.0 is a floating-point "
-        "underflow, the limit of numerical representation rather than a probability of exactly "
-        "zero.",
+        "the test, not the probability that the null hypothesis is true, and that statistical "
+        "significance does not show that a relation is large or substantively important. Here "
+        "p < .001 means that a table at least as uneven as the observed one would be very unlikely "
+        "if waiting time and missed visits were independent under the test's assumptions; the "
+        "strength of the association is conveyed separately by Cramér's V = 0.300. The raw "
+        "p-value printed by the software as 0.0 is a floating-point underflow, the limit of "
+        "numerical representation rather than a probability of exactly zero.",
     ),
     ("heading", "Interpretation for a Non-Technical Audience"),
     (
@@ -339,19 +339,21 @@ BODY_BLOCKS = [
     (
         "body",
         "The split by text message reminds us to be careful about causes. Within each of the three "
-        "longer waiting groups, patients who received a text message missed slightly fewer visits "
-        "than those who did not. That looks encouraging, but patients were not assigned to "
-        "receive a message at random, so the difference may reflect who was chosen to receive one "
-        "rather than the effect of the message itself. Across all patients, those who received a "
-        "message actually missed more visits, about 28 in 100 compared with about 17 in 100, "
-        "because messages went mostly to patients who were already waiting longer. The safe "
-        "conclusion is that a long wait and a missed visit go together; the data alone do not "
-        "show that one directly causes the other.",
+        "longer waiting groups, patients who received a text message missed fewer visits than "
+        "those who did not, but the size of the gap differed: it was small for waits of one to "
+        "seven days, about 1 patient in 100, and larger for the two longer waits, about 6 to 8 "
+        "patients in 100. That looks encouraging, but patients were not assigned to receive a "
+        "message at random, so the difference may reflect who was chosen to receive one rather "
+        "than the effect of the message itself. Across all patients, those who received a message "
+        "actually missed more visits, about 28 in 100 compared with about 17 in 100, because "
+        "messages went mostly to patients who were already waiting longer. The safe conclusion is "
+        "that a long wait and a missed visit go together; the data alone do not show that one "
+        "directly causes the other.",
     ),
     ("heading", "Limitations and Potential Bias"),
     (
         "body",
-        "The setting is narrow. The data come from public clinics in one city, Vitoria, Brazil, "
+        "The setting is narrow. The data come from public clinics in one city, Vitória, Brazil, "
         "and the appointments span about six weeks, from 2016-04-29 to 2016-06-08. Booking "
         "systems, reminder practices, and patient populations in other cities or other periods "
         "may differ, so the size of the association reported here is a description of these "
@@ -360,12 +362,11 @@ BODY_BLOCKS = [
     (
         "body",
         "The records are not a random sample of patients, clinics, or time periods; they are "
-        "convenience data generated by routine operations. A p-value describes the compatibility "
-        "of these data with the null model assuming the test's assumptions hold, and it does not "
-        "by itself justify extending the result to other places or periods (Greenland et al., "
-        "2016). Greenland et al. (2016) also caution against treating statistical significance as "
-        "proof that a finding is important or that it will generalize. Any wider claim would need "
-        "data from those other settings.",
+        "convenience data generated by routine operations. A test result describes the data in "
+        "hand. Statistical significance does not show that a finding is large or important "
+        "(Greenland et al., 2016). These results therefore describe the clinics in this file "
+        "during these six weeks; extending them to other places or periods would need data from "
+        "those settings.",
     ),
     (
         "body",
@@ -379,15 +380,14 @@ BODY_BLOCKS = [
     ),
     (
         "body",
-        "SMS reminders were not randomly assigned. Within the three longer waiting categories, "
-        "the SMS group missed less often than the no-SMS group (23.93% versus 25.03% at 1-7 days, "
-        "28.53% versus 34.52% at 8-30 days, and 29.29% versus 37.39% at 31+ days), while across "
-        "the full analysis set the SMS group missed more often (27.52% versus 17.04%). This is a "
-        "confounding pattern rather than evidence that reminders work: no same-day patient "
-        "received an SMS, and receipt was far more common among patients with longer waits, so "
-        "the overall comparison mixes any possible effect of reminders with the strong influence "
-        "of waiting time. Disentangling the two would require random assignment or a design that "
-        "balances waiting time across groups.",
+        "SMS reminders were not randomly assigned. As the Results and Figure 3 show, within each "
+        "of the three longer waiting categories the SMS group missed fewer appointments, while "
+        "across the full analysis set the SMS group missed more. This is a confounding pattern "
+        "rather than evidence that reminders work: no same-day patient received an SMS, and "
+        "receipt was far more common among patients with longer waits, so the overall comparison "
+        "mixes any possible effect of reminders with the strong influence of waiting time. "
+        "Disentangling the two would require random assignment or a design that balances waiting "
+        "time across groups.",
     ),
     (
         "body",
@@ -400,9 +400,19 @@ BODY_BLOCKS = [
     ),
     (
         "body",
+        "Keeping only the earliest booking per patient also rules out an important explanatory "
+        "factor. In their systematic review of appointment scheduling, Dantas et al. (2018) "
+        "identified high lead time and prior no-show history as the most commonly reported "
+        "significant determinants of missed appointments. Because the analysis set keeps only one "
+        "booking per patient, which is the earliest recorded in this file, the data contain no "
+        "earlier appointment history, so prior no-show history cannot be examined here or used to "
+        "distinguish patients who have missed visits before from those who have not.",
+    ),
+    (
+        "body",
         "Some variables that could matter are not in the file. There are no records of why "
-        "appointments were cancelled, how far patients travel, their income, or the weather on "
-        "the appointment day, so these factors cannot be examined as alternative explanations or "
+        "patients missed them, how far patients travel, their income, or the weather on the "
+        "appointment day, so these factors cannot be examined as alternative explanations or "
         "used to refine the interpretation.",
     ),
     (
