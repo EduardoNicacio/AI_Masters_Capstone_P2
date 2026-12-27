@@ -30,7 +30,7 @@ AUTHOR = "Eduardo Claudio Nicacio"
 INSTITUTION = "Udacity Institute of AI & Technology"
 COURSE = "Master of Science in Artificial Intelligence"
 INSTRUCTOR = "n/a"
-DUE_DATE = "December 31, 2026"
+DUE_DATE = "December 27, 2026"
 
 # Paragraph positions in the untouched template (0-based), verified from its XML.
 TITLE_INDEX = 0
@@ -145,8 +145,8 @@ BODY_BLOCKS = [
         "removing six records with impossible values and keeping each patient's earliest booking "
         "in the file. The key variables are waiting time in days between booking and appointment, "
         "whether the patient missed the visit, whether the patient received an SMS reminder, age, "
-        "health-condition flags such as hypertension and diabetes, and the neighbourhood of the "
-        "clinic. The dataset carries a CC BY-NC-SA 4.0 licence, and the raw file was not modified.",
+        "health-condition flags such as hypertension and diabetes, and the neighborhood of the "
+        "clinic. The dataset carries a CC BY-NC-SA 4.0 license, and the raw file was not modified.",
     ),
     ("heading", "Methods"),
     (
@@ -211,7 +211,7 @@ BODY_BLOCKS = [
         "contributes, and document analysis decisions so that the work can be reproduced. This "
         "project borrows those screening principles without adopting the longitudinal regression "
         "framework those authors discuss, and documenting the rule in the notebook follows the "
-        "same reproducible practice (Lusa et al., 2024). The rule changes the analysed sample: "
+        "same reproducible practice (Lusa et al., 2024). The rule changes the analyzed sample: "
         "mean waiting time rises from 10.18 days in the raw data to 13.02 days in the analysis "
         "set, and repeat-visit history is discarded, a trade-off examined further under "
         "Limitations and Potential Bias.",
@@ -272,7 +272,7 @@ BODY_BLOCKS = [
     (
         "body",
         "Figure 2 shows how the missed-appointment rate rises across the four waiting-time "
-        "categories used in the hypothesis test, with each bar labelled with its group size. The "
+        "categories used in the hypothesis test, with each bar labeled with its group size. The "
         "rate is 3.39% for same-day bookings (19,721 patients), 24.62% for waits of 1-7 days "
         "(15,396 patients), 30.89% for waits of 8-30 days (18,542 patients), and 32.30% for waits "
         "of 31+ days (8,639 patients). The largest jump is between same-day bookings and waits of "
