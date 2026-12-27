@@ -248,7 +248,7 @@ BODY_BLOCKS = [
         (
             "Figure 1",
             "Distribution of Waiting Time Between Booking and Appointment",
-            "figures/figure_1.png",
+            "figures/figure_1a.png",
         ),
     ),
     (
@@ -266,7 +266,7 @@ BODY_BLOCKS = [
         (
             "Figure 2",
             "Missed-Appointment Rate by Waiting-Time Category",
-            "figures/figure_2.png",
+            "figures/figure_2a.png",
         ),
     ),
     (
@@ -284,7 +284,7 @@ BODY_BLOCKS = [
         (
             "Figure 3",
             "Missed-Appointment Rate by Waiting-Time Category and SMS Receipt",
-            "figures/figure_3.png",
+            "figures/figure_3a.png",
         ),
     ),
     (
