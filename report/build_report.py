@@ -411,7 +411,7 @@ BODY_BLOCKS = [
     (
         "body",
         "Some variables that could matter are not in the file. There are no records of why "
-        "patients missed them, how far patients travel, their income, or the weather on the "
+        "patients missed appointments, how far patients travel, their income, or the weather on the "
         "appointment day, so these factors cannot be examined as alternative explanations or "
         "used to refine the interpretation.",
     ),
